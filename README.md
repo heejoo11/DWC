@@ -14,10 +14,10 @@ npm run build   # 타입 검증 포함
 
 ```
 src/
-  types/        # 계약 타입 (PART 7·9·10·11) — 담당 A 전용, 수정은 A만
+  types/        # 계약 타입 (PART 7·9·10·11) — 담당 1번 전용, 수정은 1번만
   fixtures/     # AI 더미 JSON — 계약 검증 기준물
-  api/          # REST·WebSocket 클라이언트 스텁 — 담당 A
-  pages/        # 화면 6개 — 설정~면접(B), 분석~추이(C)
+  api/          # REST·WebSocket 클라이언트 스텁 — 담당 1번
+  pages/        # 화면 6개 — 설정~면접(2번), 분석~추이(3번)
   components/   # 공통 컴포넌트
 ```
 
