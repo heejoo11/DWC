@@ -21,13 +21,6 @@ src/
   components/   # 공통 컴포넌트
 ```
 
-## 브랜치
-
-- `main` — 항상 실행 가능한 상태 유지. 직접 푸시 금지, PR + 승인 1명
-- `feat/contracts` — 담당 A (타입·fixtures·API/WS 스텁)
-- `feat/interview` — 담당 B (세션 설정·장치 테스트·면접 화면)
-- `feat/report` — 담당 C (분석 대기·리포트·성장 추이)
-
 ## 다른 파트 안내
 
 - **백엔드**: `src/types/`가 프론트가 가정하는 계약입니다. Pydantic 모델과 대조해주세요.
