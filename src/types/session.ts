@@ -63,6 +63,21 @@ export interface TurnVideo {
   expires_in: number;
 }
 
+/**
+ * GET /users/{id}/trend — 회차별 성장 추이 (백엔드 집계)
+ * ⚠️ 문서에 응답 스키마 없음 — PART 8-3 past_sessions 모양 기반 가정.
+ *    백엔드 확정 후 수정 (contract-notes #12)
+ */
+export interface UserTrend {
+  user_id: string;
+  sessions: {
+    session_id: string;
+    date: string; // "2026-07-01"
+    scores: { content: number; speech: number; vision: number; total: number };
+    key_metrics: { filler_count: number; eye_contact_ratio: number };
+  }[];
+}
+
 /** PART 8-1 — 문서 파싱 */
 export type DocType = "portfolio" | "presentation" | "script";
 export type DocParseState = "uploaded" | "parsing" | "ready" | "failed";

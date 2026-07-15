@@ -9,6 +9,7 @@ import type {
   Session,
   SessionReport,
   TurnVideo,
+  UserTrend,
 } from "@/types/session";
 
 const BASE = import.meta.env.VITE_API_BASE ?? "http://localhost:8000";
@@ -16,6 +17,23 @@ const BASE = import.meta.env.VITE_API_BASE ?? "http://localhost:8000";
 export async function createSession(req: CreateSessionRequest): Promise<Session> {
   // TODO(A): POST /sessions
   void req;
+  throw new Error("not implemented");
+}
+
+export async function getSession(sessionId: string): Promise<Session> {
+  // TODO(A): GET /sessions/{id}
+  void sessionId;
+  throw new Error("not implemented");
+}
+
+export async function uploadTurnRecording(
+  sessionId: string,
+  turnId: number,
+  chunk: Blob,
+): Promise<void> {
+  // TODO(A): POST /sessions/{id}/turns/{n}/upload — presigned URL 방식 권장 (PART 11)
+  // 백엔드 확정 필요: presigned 발급 → PUT 업로드 2단계인지, 직접 POST인지
+  void sessionId; void turnId; void chunk;
   throw new Error("not implemented");
 }
 
@@ -52,6 +70,12 @@ export async function getReport(sessionId: string): Promise<SessionReport> {
 export async function getTurnVideo(sessionId: string, turnId: number): Promise<TurnVideo> {
   // TODO(A): GET /sessions/{id}/turns/{n}/video — presigned URL
   void sessionId; void turnId;
+  throw new Error("not implemented");
+}
+
+export async function getUserTrend(userId: string): Promise<UserTrend> {
+  // TODO(A): GET /users/{id}/trend — 회차별 성장 추이 (백엔드 집계)
+  void userId;
   throw new Error("not implemented");
 }
 

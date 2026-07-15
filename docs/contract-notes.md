@@ -12,6 +12,8 @@
 | 4 | PART 8-1 문서 파싱 출력의 `errors[]` 요소 구조 | `{module?, code, message}`로 가정 | AI |
 | 5 | `POST /sessions` 응답 바디 형태 | `{session_id}`만 가정 (`Session` 타입 최소 정의) | 백엔드 |
 | 6 | WS 하행 `error`의 `code` 목록 — PART 10 코드와 동일한지 | string으로 열어둠 | 백엔드·AI |
+| 12 | `GET /users/{id}/trend` 응답 스키마 — 문서에 없음 | PART 8-3 past_sessions 모양 기반 가정 (`UserTrend` 타입) | 백엔드 |
+| 13 | 턴 녹화 업로드 방식 — presigned 발급 후 PUT 2단계인지 직접 POST인지 | 함수 시그니처만 정의, 방식 미정 | 백엔드 |
 
 ## 결정 완료 (근거 있음)
 
