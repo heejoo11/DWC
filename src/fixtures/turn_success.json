@@ -1,0 +1,64 @@
+{
+  "session_id": "sess_001",
+  "turn_id": 3,
+  "mode": "interview",
+  "status": "success",
+  "transcript": {
+    "text": "저는 데이터 분석 프로젝트에서 전처리를 담당했습니다",
+    "words": [
+      { "word": "저는", "start": 0.0, "end": 0.3 },
+      { "word": "데이터", "start": 0.3, "end": 0.8 },
+      { "word": "분석", "start": 0.8, "end": 1.2 },
+      { "word": "프로젝트에서", "start": 1.2, "end": 2.0 },
+      { "word": "전처리를", "start": 2.0, "end": 2.6 },
+      { "word": "담당했습니다", "start": 2.6, "end": 3.4 }
+    ]
+  },
+  "scores": { "content": 78, "speech": 82, "vision": 70, "total": 77 },
+  "content_detail": {
+    "structure": 4,
+    "star": 3,
+    "evidence": 2,
+    "relevance": 4,
+    "closing": 5,
+    "comment": "결론은 명확하나 수치 근거가 없음"
+  },
+  "speech_metrics": {
+    "duration": 85.4,
+    "syllables_per_min": 340,
+    "silence_ratio": 0.12,
+    "filler_count": 12,
+    "fillers": [
+      { "word": "어", "count": 5, "timestamps": [3.2, 12.5, 20.1, 31.0, 45.6] },
+      { "word": "그니까", "count": 2, "timestamps": [15.3, 40.2] }
+    ]
+  },
+  "vision_metrics": {
+    "eye_contact_ratio": 0.64,
+    "head_movement": 0.09,
+    "expression_stability": 0.85,
+    "series": [
+      { "t": 0.0, "gaze_off": false, "head_yaw": 2.1 },
+      { "t": 0.33, "gaze_off": true, "head_yaw": 8.4 },
+      { "t": 0.67, "gaze_off": false, "head_yaw": 3.0 }
+    ],
+    "environment_quality": null
+  },
+  "feedback": {
+    "strength": "프로젝트 경험을 구체적으로 언급함",
+    "weakness": "본인 역할과 성과 수치가 불명확",
+    "recommendation": "STAR 구조로 재구성 권장",
+    "closing_feedback": "끝맺음이 '이상입니다.'로 명확하고 군더더기 없이 깔끔하게 처리되었습니다."
+  },
+  "next_question": "그 프로젝트에서 직접 해결한 문제는 무엇인가요?",
+  "timeline": [],
+  "resilience": null,
+  "improved_answer": null,
+  "presentation": null,
+  "model_versions": {
+    "stt": "whisper-large-v3",
+    "vision": "mediapipe",
+    "llm": "gpt-5-mini",
+    "doc_parser": "pymupdf"
+  }
+}

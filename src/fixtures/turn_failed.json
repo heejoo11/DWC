@@ -1,0 +1,30 @@
+{
+  "session_id": "sess_001",
+  "turn_id": 6,
+  "mode": "interview",
+  "status": "failed",
+  "errors": [
+    {
+      "module": "stt",
+      "code": "AUDIO_TOO_SHORT",
+      "message": "답변 3초 미만"
+    }
+  ],
+  "transcript": null,
+  "scores": null,
+  "content_detail": null,
+  "speech_metrics": null,
+  "vision_metrics": null,
+  "feedback": null,
+  "next_question": null,
+  "timeline": [],
+  "resilience": null,
+  "improved_answer": null,
+  "presentation": null,
+  "model_versions": {
+    "stt": "whisper-large-v3",
+    "vision": "mediapipe",
+    "llm": "gpt-5-mini",
+    "doc_parser": "pymupdf"
+  }
+}

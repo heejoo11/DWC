@@ -1,0 +1,54 @@
+{
+  "session_id": "sess_001",
+  "turn_id": 5,
+  "mode": "interview",
+  "status": "partial",
+  "errors": [
+    {
+      "module": "vision",
+      "code": "NO_FACE_DETECTED",
+      "message": "얼굴 미검출 프레임 80% 초과"
+    }
+  ],
+  "transcript": {
+    "text": "저는 협업 과정에서 갈등을 조율한 경험이 있습니다",
+    "words": [
+      { "word": "저는", "start": 0.0, "end": 0.3 },
+      { "word": "협업", "start": 0.3, "end": 0.7 }
+    ]
+  },
+  "scores": { "content": 74, "speech": 80, "vision": 0, "total": 68 },
+  "content_detail": {
+    "structure": 4,
+    "star": 4,
+    "evidence": 3,
+    "relevance": 4,
+    "closing": 3,
+    "comment": "경험 서술은 구체적이나 마무리가 흐림"
+  },
+  "speech_metrics": {
+    "duration": 61.0,
+    "syllables_per_min": 320,
+    "silence_ratio": 0.1,
+    "filler_count": 6,
+    "fillers": [{ "word": "어", "count": 3, "timestamps": [4.0, 22.5, 50.1] }]
+  },
+  "vision_metrics": null,
+  "feedback": {
+    "strength": "갈등 상황과 본인 행동을 구분해 설명함",
+    "weakness": "결과 수치가 없음",
+    "recommendation": "조율 결과를 정량적으로 제시할 것",
+    "closing_feedback": "말꼬리가 흐려지며 끝나 마무리 인상이 약합니다."
+  },
+  "next_question": "그 갈등에서 상대방 입장은 무엇이었나요?",
+  "timeline": [],
+  "resilience": null,
+  "improved_answer": null,
+  "presentation": null,
+  "model_versions": {
+    "stt": "whisper-large-v3",
+    "vision": "mediapipe",
+    "llm": "gpt-5-mini",
+    "doc_parser": "pymupdf"
+  }
+}

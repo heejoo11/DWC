@@ -1,0 +1,12 @@
+{
+  "session_id": "sess_004",
+  "status": "success",
+  "session_scores": { "content": 78, "speech": 82, "vision": 70, "total": 77 },
+  "summary": {
+    "overall_comment": "전반적으로 답변 구조가 개선되었습니다",
+    "strengths": ["프로젝트 경험을 구체적으로 언급", "두괄식 구조 정착"],
+    "weaknesses": ["압박 질문에서 답변이 길어짐", "수치 근거 부족"]
+  },
+  "growth_narrative": "필러워드가 18회에서 9회로 감소했습니다. 답변 초반에 결론을 먼저 제시하면서 구조 점수가 상승했습니다. 다만 압박형 꼬리질문에서는 여전히 답변이 길어지는 경향이 있습니다.",
+  "priority_improvement": "다음 연습에서는 압박 질문에 대해 30초 안에 결론부터 말하는 연습이 필요합니다."
+}

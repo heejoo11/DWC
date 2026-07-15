@@ -72,3 +72,23 @@ export interface DocParseStatus {
   status: DocParseState;
   doc_id: string | null; // ready일 때 발급
 }
+
+/** PART 8-1 — AI 문서 파싱 출력 (백엔드 경유로 프론트가 볼 수 있는 형태) */
+export interface DocParseOutput {
+  session_id: string;
+  doc_type: DocType;
+  status: "success" | "failed";
+  doc_id: string | null;
+  parsed: {
+    page_count: number;
+    pages: {
+      page: number;
+      title: string;
+      text: string;
+      has_chart: boolean;
+      numbers: string[];
+    }[];
+    full_text: string;
+  } | null;
+  errors: { module?: string; code: string; message: string }[];
+}

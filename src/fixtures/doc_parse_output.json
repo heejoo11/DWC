@@ -1,0 +1,20 @@
+{
+  "session_id": "sess_001",
+  "doc_type": "presentation",
+  "status": "success",
+  "doc_id": "doc_abc123",
+  "parsed": {
+    "page_count": 15,
+    "pages": [
+      {
+        "page": 1,
+        "title": "고객 이탈 예측 모델",
+        "text": "랜덤 포레스트로 정확도 85% 달성...",
+        "has_chart": true,
+        "numbers": ["85%"]
+      }
+    ],
+    "full_text": "..."
+  },
+  "errors": []
+}

@@ -1,0 +1,86 @@
+{
+  "session_id": "sess_001",
+  "turn_id": 4,
+  "mode": "presentation",
+  "status": "success",
+  "transcript": {
+    "text": "이 그래프에서 보시면 정확도가 85%까지 올라갔고, 다음 장에서 한계점을 말씀드리겠습니다",
+    "words": [
+      { "word": "이", "start": 0.0, "end": 0.2 },
+      { "word": "그래프에서", "start": 0.2, "end": 0.9 }
+    ]
+  },
+  "scores": { "content": 72, "speech": 76, "vision": 68, "total": 72 },
+  "content_detail": {
+    "structure": 3,
+    "star": 3,
+    "evidence": 3,
+    "relevance": 4,
+    "closing": 4,
+    "comment": "수치는 제시했으나 출처 언급이 없음"
+  },
+  "speech_metrics": {
+    "duration": 92.1,
+    "syllables_per_min": 355,
+    "silence_ratio": 0.15,
+    "filler_count": 9,
+    "fillers": [{ "word": "어", "count": 4, "timestamps": [5.1, 13.0, 26.4, 41.2] }]
+  },
+  "vision_metrics": {
+    "eye_contact_ratio": 0.58,
+    "head_movement": 0.12,
+    "expression_stability": 0.8,
+    "series": [
+      { "t": 0.0, "gaze_off": false, "head_yaw": 1.4 },
+      { "t": 0.33, "gaze_off": false, "head_yaw": 2.2 }
+    ],
+    "environment_quality": "fair"
+  },
+  "feedback": {
+    "strength": "슬라이드 흐름에 맞춰 안정적으로 발표함",
+    "weakness": "압박 질문 직후 시선이 흔들리고 필러가 급증함",
+    "recommendation": "핵심 수치는 출처와 함께 제시할 것",
+    "closing_feedback": "다음 장 예고로 자연스럽게 마무리했습니다."
+  },
+  "next_question": "12페이지 그래프는 결론과 어떻게 연결되나요?",
+  "timeline": [
+    {
+      "start": 12.0,
+      "end": 26.0,
+      "events": ["gaze_off_spike", "filler_spike"],
+      "note": "압박 질문 직후 시선 이탈·필러 급증"
+    }
+  ],
+  "resilience": {
+    "baseline_window": [0.0, 10.0],
+    "spike_at": 12.0,
+    "recovery_seconds": 14.0,
+    "trigger": "hot_followup"
+  },
+  "improved_answer": "저는 팀 프로젝트에서 데이터 전처리를 담당해 AUC를 0.68→0.74로 개선했습니다. 구체적으로는 결측치 처리 방식을 바꿔 학습 안정성을 높였습니다.",
+  "presentation": {
+    "current_slide": 12,
+    "slide_mismatches": [
+      {
+        "slide": 12,
+        "issue": "unexplained",
+        "question": "12페이지 그래프는 결론과 어떻게 연결되나요?"
+      },
+      {
+        "slide": 7,
+        "issue": "conflict",
+        "question": "슬라이드는 A인데 발표는 B였습니다. 차이를 설명해주세요."
+      }
+    ],
+    "script_deviation": {
+      "skipped_slides": [3, 7],
+      "note": "대본 대비 2개 슬라이드를 건너뜀"
+    }
+  },
+  "model_versions": {
+    "stt": "whisper-large-v3",
+    "vision": "mediapipe",
+    "llm": "gpt-5-mini",
+    "doc_parser": "pymupdf"
+  }
+}

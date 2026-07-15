@@ -1,0 +1,12 @@
+{
+  "session_id": "sess_001",
+  "status": "success",
+  "session_scores": { "content": 74, "speech": 79, "vision": 66, "total": 73 },
+  "summary": {
+    "overall_comment": "첫 연습으로는 답변 구조가 안정적입니다",
+    "strengths": ["프로젝트 경험을 구체적으로 언급", "두괄식 시도"],
+    "weaknesses": ["수치 근거 부족", "압박 질문에서 답변이 길어짐"]
+  },
+  "growth_narrative": null,
+  "priority_improvement": null
+}
